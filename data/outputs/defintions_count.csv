@@ -1,0 +1,22 @@
+Publication Year,definition,Count Of Articles,Total Articles in the year,Percentage
+2022,Computational Phenotype Model based on U09.9,1,2,50.0
+2022,Long COVID Clinic visit,1,2,50.0
+2023,Computational Phenotype Model based on Long COVID Clinic visit,1,7,14.29
+2023,ICD Code: U09.9,4,7,57.14
+2023,"Long COVID Clinic visit, ICD Code: B94.8, ICD Code: U09.9, Computational Phenotype Model based on U09.9",1,7,14.29
+2023,"Long COVID Clinic visit, ICD Code: U09.9",1,7,14.29
+2024,Computational Phenotype Model based on U09.9,1,12,8.33
+2024,"ICD Code: B94.8, ICD Code: U09.9",3,12,25.0
+2024,ICD Code: U09.9,5,12,41.67
+2024,"ICD Code: U09.9, Computational Phenotype Model based on Long COVID Clinic visit",1,12,8.33
+2024,"ICD Code: U09.9, Computational Phenotype Model based on U09.9",1,12,8.33
+2024,"Long COVID Clinic visit, ICD Code: B94.8, ICD Code: U09.9, OMOP : 705076",1,12,8.33
+2025,,1,12,8.33
+2025,"Computational Phenotype Model based on Long COVID Clinic visit, Computational Phenotype Model based on U09.9",2,12,16.67
+2025,Computational Phenotype Model based on U09.9,3,12,25.0
+2025,"ICD Code: B94.8, ICD Code: U09.9",1,12,8.33
+2025,"ICD Code: B94.8, ICD Code: U09.9, Computational Phenotype Model based on U09.9",1,12,8.33
+2025,"ICD Code: B94.8, ICD Code: U09.9, Observation Concept ID : 2004207791, Computational Phenotype Model based on Long COVID Clinic visit",1,12,8.33
+2025,ICD Code: U09.9,1,12,8.33
+2025,"Long COVID Clinic visit, ICD Code: U09.9, Symptoms",1,12,8.33
+2025,NLP,1,12,8.33
